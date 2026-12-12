@@ -1,6 +1,4 @@
-# Roccat Tyon Control for MacOS and Linux
-
-## ROCCAT Tyon Control Software User Manual
+# ROCCAT Tyon Control Software User Manual
 This manual explains the features of the ROCCAT Tyon configuration software, 
 which allows you to set up up to five different profiles for your mouse.
 
