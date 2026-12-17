@@ -1,6 +1,6 @@
-# ROCCAT Tyon Control Software User Manual
-This manual explains the features of the ROCCAT Tyon configuration software, 
-which allows you to set up up to five different profiles for your mouse.
+# ROCCAT Tyon Control Software and User Manual
+A small native macOS app for configuring a ROCCAT Tyon gaming mouse (black or white) without ROCCAT's discontinued Swarm software. It talks to the mouse directly over USB HID feature reports; nothing is installed system-wide and no driver is needed.
+This manual explains the features of the ROCCAT Tyon configuration software, which allows you to set up up to five different profiles for your ROCCAT Tyon gaming mouse.
 
 [Quick start: Download the app](https://tyon.eofsl.com/)
 
